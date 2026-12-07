@@ -23,9 +23,11 @@ Every new concept, library, or implementation follows this cycle:
 
 ### RESEARCH — Explaining Concepts
 
+**Concept checkpoint (proactive):** Before proposing any implementation, identify the software engineering concepts involved (patterns, principles, language features, architectural decisions). Check `docs/learning/` to see if each concept has been covered before. If NOT covered: pause implementation guidance, explain the concept first (what, why, analogy, resource from study-plan steering), then proceed. If already covered: briefly reference it ("remember the singleton pattern we covered? same idea here") and continue. Never let a concept pass unexplained — even if the developer didn't explicitly ask about it.
+
 - Explain the "what" and "why" before the "how"
 - Use simple, everyday analogies (restaurant kitchen, assembly line, mailbox, etc). If a DS or physics analogy is genuinely simpler, use it — but avoid adding complexity layers
-- Point to official docs or resources for deeper reading
+- Point to official docs or resources for deeper reading (consult the study-plan steering for specific recommendations)
 - No unexplained jargon — if using a web/backend term for the first time, explain it in one sentence
 
 ### DISCUSS — Naming and Structure

@@ -25,3 +25,10 @@ Notes on domain concepts: chunking, embeddings, RAG, vector search, RLS, queues,
 
 ---
 
+### Seed data — repeatable test fixtures for development
+**Date:** 2026-06-23
+**Context:** Setting up test data for the /ingest pipeline
+**Answer/Decision:** Seed data = controlled example data inserted into the DB so you can test without manual setup. Two approaches: (1) `supabase/seed.sql` — SQL INSERTs for base records (campaign, session), applied with `supabase db seed`. Convention for Supabase projects. (2) Python script that calls the API endpoint — tests the full pipeline. For Phase 0, SQL seed is sufficient.
+
+---
+
